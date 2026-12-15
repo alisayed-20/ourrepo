@@ -60,6 +60,18 @@ function Header() {
           >
             Users
           </NavLink>
+          <NavLink
+            to="/login"
+            className={({ isActive }) =>
+              `rounded-full px-7 py-3 font-bold shadow-md transition-all duration-300 ${
+                isActive
+                  ? "bg-blue-600 text-white"
+                  : "bg-gray-400/30 text-gray-200 hover:bg-gray-400/50"
+              }`
+            }
+          >
+            Login
+          </NavLink>
         
         </div>
       </nav>

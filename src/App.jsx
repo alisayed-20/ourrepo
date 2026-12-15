@@ -9,6 +9,7 @@ import MasterLayout from "./components/Layout/masterlayout";
 import SimpleLayout from "./components/Layout/simplelayout";
 import CourseDetails from "./Pages/coursedetails";
 import Users from "./Pages/users";
+import Login from "./Pages/login";
 
 function App() {
   return (
@@ -20,6 +21,8 @@ function App() {
           <Route path="courses" element={<Courses />} />
           <Route path="courses/:id" element={<CourseDetails />} />
           <Route path="users" element={<Users />} />
+          <Route path="login" element={<Login />} />
+
 
 
         </Route>
