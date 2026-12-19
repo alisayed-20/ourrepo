@@ -1,4 +1,4 @@
-import background from "../assets/background.png"
+import background from "../assets/background.PNG"
 export default function Home() {
   return (
     <div className="mx-auto grid min-h-[calc(100vh-106px)] max-w-7xl items-center gap-10 px-8 md:grid-cols-2">
