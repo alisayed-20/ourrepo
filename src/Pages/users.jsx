@@ -1,13 +1,7 @@
 import { useEffect, useState } from "react";
 
-type User = {
-  id: number;
-  name: string;
-  age: number;
-};
-
 export default function Users() {
-  const [users, setusers] = useState<User[]>([]);
+  const [users, setusers] = useState([]);
   const [isloading, setisloading] = useState(true);
   const [error, seterror] = useState(false);
 

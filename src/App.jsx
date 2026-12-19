@@ -10,20 +10,25 @@ import SimpleLayout from "./components/Layout/simplelayout";
 import CourseDetails from "./Pages/coursedetails";
 import Users from "./Pages/users";
 import Login from "./Pages/login";
-import Weather from "./Pages/weather";
+
 
 function App() {
+
+
+
+
   return (
     <div className="flex min-h-screen flex-col">
-      <Routes>
-        <Route element={<MasterLayout />}>
+
+          <Routes>
+        <Route element={<MasterLayout  />}>
           <Route path="/" element={<Home />} />
           <Route path="about" element={<About />} />
           <Route path="courses" element={<Courses />} />
           <Route path="courses/:id" element={<CourseDetails />} />
           <Route path="users" element={<Users />} />
-          <Route path="login" element={<Login />} />
-          <Route path="weather" element={<Weather />} />
+          <Route path="login" element={<Login  />} />
+          
 
 
 
@@ -34,6 +39,7 @@ function App() {
           <Route path="*" element={<NotFound />} />
         </Route>
       </Routes>
+      
     </div>
   );
 }
