@@ -1,4 +1,4 @@
-import background from "../assets/Capture.png";
+import background from "../../src/assets/Capture.png";
 
 export default function Home() {
   return (
